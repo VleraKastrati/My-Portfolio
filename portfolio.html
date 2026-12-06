@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="images/fav-icon.jpg">
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Vlerë Kastrati</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>Databricks Certified Data Engineer Associate with a strong interest in Data Engineering and a background
+                in Front-End Development. Skilled in Python, SQL, and Databricks, with hands-on experience gained
+                through data engineering projects. Detail-oriented and eager to learn, improve technical skills, and
+                contribute to building practical data solutions.
+            </p>
+            <div class="social-media">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+            </div>
+            <a href="#" class="btn">Download CV</a>
+        </div>
+        <div class="home-img">
+            <img src="images/photo.jpg" alt="Photo of me">
+        </div>
+    </section>
+
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/aboutme-img.png" alt="">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Data & Front-End Developer!</h3>
+            <p> A technology professional with a background in Front-End Development, with knowledge of building
+                responsive and user-friendly web applications using HTML, CSS, JavaScript, and React.<br> Transitioned
+                into
+                Data Engineering, with practical skills in Python, SQL, PySpark, and Databricks. Knowledgeable in data
+                ingestion, transformation, data quality, metadata governance, and end-to-end data pipeline development
+                using Delta Lake and Medallion Architecture. Familiar with Auto Loader, Unity Catalog, and workflow
+                orchestration, with a focus on building reliable data solutions and continuously developing technical
+                skills. </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <img src="images/databricks-icon.png" class="service-img" alt="databricks image">
+                <h3>Databricks Certified</h3>
+                <p>Successfully earned the Databricks Certified Data Engineer Associate certification, gaining knowledge
+                    of Apache Spark, SQL, Delta Lake, Lakehouse architecture, and building data pipelines. Developed
+                    practical skills in data processing, transformation, and modern data engineering workflows.</p>
+                <a href="https://credentials.databricks.com/96d14905-c304-472b-98d1-cf90f4bd7894#acc.1zRNqsMa"
+                    target="_blank" class="certificate-link">
+                    <i class='bx bx-link-external'></i>
+                </a>
+
+            </div>
+
+
+            <div class="services-box">
+                <img src="images/data-image.png" class="service-img" alt="data image">
+                <h3>Data Engineering</h3>
+                <p>Worked on hands-on projects including Metadata Governance, Bank Transactions, and Online Store
+                    data pipelines. Gained experience in designing data workflows, implementing Bronze, Silver, and Gold
+                    layers, handling data quality, and transforming raw data into structured, analytics-ready datasets.
+                </p>
+                <a href="#" class="btn">Read More</a>
+
+            </div>
+
+
+            <div class="services-box">
+                <img src="images/frontend-image.png" class="service-img" alt="data image">
+                <h3>Front-End Development</h3>
+                <p>Built practical front-end development skills using HTML, CSS, JavaScript, and React, gaining
+                    knowledge of responsive design, reusable components, and modern web development. Developed
+                    experience in creating interactive user interfaces, structuring web applications, and building
+                    functional, user-friendly websites.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="images/code-img1.jpg" alt="codding image">
+                <div class="portfolio-layer">
+                    <h4>Data Governance - Capstone Project</h4>
+                    <p>Collaborated in a team to build a Data Governance project using Databricks and PySpark, focusing
+                        on metadata management, data quality, and the Medallion Architecture.</p>
+                    <a href=https://github.com/VleraKastrati/DataGovernance-CapstoneProject><i
+                            class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/code-img.jpg" alt="codding image">
+                <div class="portfolio-layer">
+                    <h4>Online Store Project</h4>
+                    <p>This project demonstrates an end-to-end data engineering pipeline for an online store dataset
+                        using the Medallion Architecture.</p>
+                    <a href=https://github.com/VleraKastrati/databricks-online-store-pipeline.git><i
+                            class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/code-img2.jpg" alt="codding image">
+                <div class="portfolio-layer">
+                    <h4>Bank Transactions Project</h4>
+                    <p>This project demonstrates an end-to-end data pipeline built using Databricks, PySpark, Delta
+                        Lake, and SQL. It processes sample bank transaction data through Bronze, Silver, and Gold
+                        layers.</p>
+                    <a href=https://github.com/VleraKastrati/bank-transactions-data-pipeline.git><i
+                            class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Vlerë | All Rights Reserved.</p>
+        </div>
+        <div class="footer-icon">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
